@@ -6,6 +6,8 @@
 
 <h1 align="center">AliasMail MCP Server</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-aliasmail-space-aliasmail-mcp-90ea2577/badge.svg)](https://www.tensorblock.co/mcp/servers/github-aliasmail-space-aliasmail-mcp-90ea2577)
+
 <p align="center">
   <strong>The Official Model Context Protocol (MCP) Server for <a href="https://aliasmail.space/">AliasMail.space</a></strong><br>
   Instant, zero-log disposable email inboxes, autonomous OTP / verification code extraction, and deep email security tools for AI agents.
